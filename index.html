@@ -1,631 +1,977 @@
 <!DOCTYPE html>
-<html lang="en">
+<html lang="en" data-bs-theme="dark">
 
 <head>
-
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="Portfolio of Ayoraf Hossain — Software Engineering (BSSE) undergraduate at IIT, NSTU specializing in Flutter & Firebase, Java Swing, Python network sockets, databases, and machine learning.">
+    <title>Ayoraf Hossain | Software Engineering Portfolio</title>
+    <link rel="icon" type="image/svg+xml" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect width='64' height='64' rx='14' fill='%230f172a'/%3E%3Ccircle cx='32' cy='32' r='24' fill='none' stroke='%233b82f6' stroke-width='4'/%3E%3Ctext x='32' y='40' text-anchor='middle' font-family='Arial,sans-serif' font-size='26' font-weight='700' fill='%23ffffff'%3EAH%3C/text%3E%3C/svg%3E">
 
-    <title>Ayoraf Hossain | Portfolio</title>
+    <!-- Google Fonts -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=JetBrains+Mono:wght@400;500;600;700&family=Plus+Jakarta+Sans:wght@600;700;800&display=swap" rel="stylesheet">
 
-    <!-- Bootstrap CSS -->
+    <!-- Bootstrap CSS & Icons -->
     <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/css/bootstrap.min.css" rel="stylesheet">
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.11.3/font/bootstrap-icons.min.css">
 
-    <!-- Bootstrap Icons -->
-    <link rel="stylesheet"
-    href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.11.3/font/bootstrap-icons.min.css">
-
-    <style>
-
-        *{
-            margin:0;
-            padding:0;
-            box-sizing:border-box;
-        }
-
-        html{
-            scroll-behavior:smooth;
-        }
-
-        body{
-            background:#020617;
-            color:white;
-            font-family:Arial, sans-serif;
-        }
-
-        /* Navbar */
-
-        .custom-navbar{
-            background:#0f172a;
-        }
-
-        .logo{
-            font-size:28px;
-        }
-
-        .nav-link{
-            transition:0.3s;
-        }
-
-        .nav-link:hover{
-            color:#3b82f6 !important;
-        }
-
-        /* Hero */
-
-        .hero{
-            min-height:100vh;
-            display:flex;
-            align-items:center;
-            padding-top:100px;
-        }
-
-        .hello-text{
-            color:#ffffff;
-        }
-
-        .main-name{
-            font-size:65px;
-            font-weight:bold;
-            color:#3b82f6;
-        }
-
-        .profession{
-            margin-top:15px;
-            color:white;
-        }
-
-        .hero-description{
-            margin-top:20px;
-            line-height:1.8;
-            color:#ffffff;
-        }
-
-        .btn-custom{
-            margin-top:15px;
-            margin-right:10px;
-        }
-
-        .social-icons{
-            margin-top:30px;
-        }
-
-        .social-icons a{
-            color:white;
-            font-size:30px;
-            margin-right:20px;
-            transition:0.3s;
-        }
-
-        .social-icons a:hover{
-            color:#3b82f6;
-        }
-
-        .image-border{
-            width:350px;
-            height:350px;
-            margin:auto;
-            border-radius:50%;
-            border:4px solid #3b82f6;
-            padding:10px;
-            box-shadow:0 0 25px #3b82f6;
-        }
-
-        .profile-image{
-            width:100%;
-            height:100%;
-            border-radius:50%;
-            object-fit:cover;
-        }
-
-        /* Sections */
-
-        .section-padding{
-            padding:100px 0;
-        }
-
-        .section-title{
-            font-size:45px;
-            font-weight:bold;
-            margin-bottom:20px;
-            color:#3b82f6;
-        }
-
-        .about-text{
-            max-width:700px;
-            margin:auto;
-            line-height:2;
-            color:#ffffff;
-        }
-
-        .dark-section{
-            background:#0f172a;
-        }
-
-        /* Skills */
-
-        .skill-card{
-            background:#1e293b;
-            padding:40px;
-            text-align:center;
-            border-radius:20px;
-            transition:0.3s;
-            height:100%;
-        }
-
-        .skill-card:hover{
-            transform:translateY(-10px);
-            box-shadow:0 0 20px #3b82f6;
-        }
-
-        .skill-card i{
-            font-size:50px;
-            color:#3b82f6;
-            margin-bottom:15px;
-        }
-
-        /* Projects */
-
-        .project-card{
-            background:#1e293b;
-            color:white;
-            border:none;
-            border-radius:20px;
-            overflow:hidden;
-            transition:0.3s;
-        }
-
-        .project-card:hover{
-            transform:translateY(-10px);
-            box-shadow:0 0 20px #3b82f6;
-        }
-
-        .project-card img{
-            height:250px;
-            object-fit:cover;
-        }
-
-        /* Footer */
-
-        footer{
-            background:black;
-            text-align:center;
-            padding:20px;
-        }
-
-        /* Responsive */
-
-        @media(max-width:768px){
-
-            .main-name{
-                font-size:45px;
-            }
-
-            .hero{
-                text-align:center;
-            }
-
-            .image-border{
-                width:250px;
-                height:250px;
-                margin-top:50px;
-            }
-
-        }
-
-    </style>
-
+    <!-- Portfolio Styles -->
+    <link rel="stylesheet" href="css/style.css">
 </head>
 
 <body>
 
-<!-- Navbar -->
-
-<nav class="navbar navbar-expand-lg navbar-dark fixed-top custom-navbar">
-
-    <div class="container">
-
-        <a class="navbar-brand fw-bold logo" href="#">
-            Ayoraf Hossain
-        </a>
-
-        <button class="navbar-toggler"
-        type="button"
-        data-bs-toggle="collapse"
-        data-bs-target="#navbar">
-
-            <span class="navbar-toggler-icon"></span>
-
-        </button>
-
-        <div class="collapse navbar-collapse" id="navbar">
-
-            <ul class="navbar-nav ms-auto">
-
-                <li class="nav-item">
-                    <a class="nav-link active" href="#home">Home</a>
-                </li>
-
-                <li class="nav-item">
-                    <a class="nav-link" href="#about">About</a>
-                </li>
-
-                <li class="nav-item">
-                    <a class="nav-link" href="#skills">Skills</a>
-                </li>
-
-                <li class="nav-item">
-                    <a class="nav-link" href="#projects">Projects</a>
-                </li>
-
-                <li class="nav-item">
-                    <a class="nav-link" href="#contact">Contact</a>
-                </li>
-
-            </ul>
-
-        </div>
-
-    </div>
-
-</nav>
-
-<!-- Hero -->
-
-<section id="home" class="hero">
-
-    <div class="container">
-
-        <div class="row align-items-center">
-
-            <!-- Left -->
-
-            <div class="col-lg-6">
-
-                <h3 class="hello-text">
-                    Hi, I'm
-                </h3>
-
-                <h1 class="main-name">
-                    Ayoraf Hossain
-                </h1>
-
-                <h4 class="profession">
-                    Software Engineering Student
-                </h4>
-
-                <p class="hero-description">
-
-                    BSSE Student at Institute of Information Technology (IIT),
-                    Noakhali Science and Technology University.
-                    Passionate about Java, Flutter and Web Development.
-
-                </p>
-
-                <a href="#projects" class="btn btn-primary btn-custom">
-                    <i class="bi bi-folder"></i>
-                    View Projects
+    <!-- Navbar -->
+    <header>
+        <nav class="navbar navbar-expand-xl navbar-dark fixed-top custom-navbar" id="mainNavbar" aria-label="Primary Navigation">
+            <div class="container">
+                <a class="navbar-brand logo" href="#home">
+                    <span class="logo-dot" aria-hidden="true"></span>
+                    <span>Ayoraf Hossain</span>
                 </a>
 
-                <a href="#contact" class="btn btn-outline-light btn-custom">
-                    <i class="bi bi-envelope"></i>
-                    Contact Me
-                </a>
+                <button class="navbar-toggler border-secondary" type="button" data-bs-toggle="collapse" data-bs-target="#navbarNav" aria-controls="navbarNav" aria-expanded="false" aria-label="Toggle navigation">
+                    <span class="navbar-toggler-icon"></span>
+                </button>
 
-                <div class="social-icons">
-
-                    <a href="https://github.com/AyorafHossain" target="_blank">
-                        <i class="bi bi-github"></i>
-                    </a>
-
-                    <a href="https://linkedin.com" target="_blank">
-                        <i class="bi bi-linkedin"></i>
-                    </a>
-
-                </div>
-
-            </div>
-
-            <!-- Right -->
-
-            <div class="col-lg-6 text-center">
-
-                <div class="image-border">
-
-                    <img src="/images/profile.jpg"
-                    alt="Profile"
-                    class="profile-image">
-
-                </div>
-
-            </div>
-
-        </div>
-
-    </div>
-
-</section>
-
-<!-- About -->
-
-<section id="about" class="section-padding">
-
-    <div class="container text-center">
-
-        <h2 class="section-title">
-            About Me
-        </h2>
-
-        <p class="about-text">
-
-            I am a BSSE student at Institute of Information Technology (IIT),
-            Noakhali Science and Technology University.
-            I love building desktop, mobile and web applications using modern technologies.
-            I enjoy learning new programming concepts and solving real-world problems.
-
-        </p>
-
-    </div>
-
-</section>
-
-<!-- Skills -->
-
-<section id="skills" class="section-padding dark-section">
-
-    <div class="container">
-
-        <h2 class="section-title text-center">
-            Skills
-        </h2>
-
-        <div class="row g-4 mt-4">
-
-            <div class="col-md-3">
-                <div class="skill-card">
-                    <i class="bi bi-cup-hot-fill"></i>
-                    <h5>Java</h5>
+                <div class="collapse navbar-collapse" id="navbarNav">
+                    <ul class="navbar-nav ms-auto align-items-xl-center gap-xl-1 mt-3 mt-xl-0">
+                        <li class="nav-item"><a class="nav-link active" href="#home">Home</a></li>
+                        <li class="nav-item"><a class="nav-link" href="#skills">Technical Skills</a></li>
+                        <li class="nav-item"><a class="nav-link" href="#education">Education</a></li>
+                        <li class="nav-item"><a class="nav-link" href="#projects">Projects</a></li>
+                        <li class="nav-item"><a class="nav-link" href="#competitive-programming">Competitive Programming</a></li>
+                        <li class="nav-item"><a class="nav-link" href="#achievements">Achievements</a></li>
+                        <li class="nav-item"><a class="nav-link" href="#contact">Contact</a></li>
+                        <li class="nav-item ms-xl-2 mt-2 mt-xl-0">
+                            <a href="Ayoraf_Hossain_Internship_CV2.pdf" target="_blank" rel="noopener noreferrer" class="btn btn-nav-cv">
+                                <i class="bi bi-file-earmark-pdf me-1"></i>View CV
+                            </a>
+                        </li>
+                    </ul>
                 </div>
             </div>
+        </nav>
+    </header>
 
-            <div class="col-md-3">
-                <div class="skill-card">
-                    <i class="bi bi-code-slash"></i>
-                    <h5>C</h5>
-                </div>
-            </div>
+    <main>
 
-            <div class="col-md-3">
-                <div class="skill-card">
-                    <i class="bi bi-filetype-cpp"></i>
-                    <h5>C++</h5>
-                </div>
-            </div>
+        <!-- Hero Section -->
+        <section id="home" class="hero">
+            <div class="container">
+                <div class="row align-items-center g-5">
+                    <div class="col-lg-7">
+                        <div class="status-badge">
+                            <span class="status-dot" aria-hidden="true"></span>
+                            <span>Seeking Software Engineering Internship (SE 4100)</span>
+                        </div>
 
-            <div class="col-md-3">
-                <div class="skill-card">
-                    <i class="bi bi-phone-fill"></i>
-                    <h5>Flutter</h5>
-                </div>
-            </div>
+                        <p class="hello-text">Hello, I'm</p>
+                        <h1 class="main-name">Ayoraf Hossain</h1>
+                        <h2 class="profession">Software Engineering Undergraduate · IIT, NSTU</h2>
 
-            <div class="col-md-3">
-                <div class="skill-card">
-                    <i class="bi bi-filetype-html"></i>
-                    <h5>HTML</h5>
-                </div>
-            </div>
-
-            <div class="col-md-3">
-                <div class="skill-card">
-                    <i class="bi bi-filetype-css"></i>
-                    <h5>CSS</h5>
-                </div>
-            </div>
-
-            <div class="col-md-3">
-                <div class="skill-card">
-                    <i class="bi bi-filetype-js"></i>
-                    <h5>JavaScript</h5>
-                </div>
-            </div>
-
-            <div class="col-md-3">
-                <div class="skill-card">
-                    <i class="bi bi-bootstrap-fill"></i>
-                    <h5>Bootstrap</h5>
-                </div>
-            </div>
-
-            <div class="col-md-3 mx-auto">
-                <div class="skill-card">
-                    <i class="bi bi-github"></i>
-                    <h5>Git & GitHub</h5>
-                </div>
-            </div>
-
-        </div>
-
-    </div>
-
-</section>
-
-<!-- Projects -->
-
-<section id="projects" class="section-padding">
-
-    <div class="container">
-
-        <h2 class="section-title text-center">
-            Projects
-        </h2>
-
-        <div class="row g-4 mt-4">
-
-            <!-- Project 1 -->
-
-            <div class="col-md-4">
-
-                <div class="card project-card h-100">
-
-                    <img src="/images/cal.png"
-                    class="card-img-top">
-
-                    <div class="card-body">
-
-                        <h5 class="card-title">
-                            SmartCalc
-                        </h5>
-
-                        <p class="card-text">
-
-                            Advanced scientific calculator using Java Swing.
-
+                        <p class="hero-description">
+                            I’m a Software Engineering (BSSE) undergraduate at the Institute of Information Technology (IIT),
+                            Noakhali Science and Technology University (NSTU). I build mobile apps with Flutter and Firebase
+                            and desktop applications with Java Swing, drawing on my foundation in object-oriented programming,
+                            data structures and algorithms, distributed systems, and databases. My projects also include
+                            network applications using Python sockets and machine learning pipelines.
                         </p>
 
-                        <a href="https://github.com/AyorafHossain/Advance-Scientific-Calculator.git"
-                        target="_blank"
-                        class="btn btn-primary">
+                        <div class="hero-actions">
+                            <a href="#projects" class="btn-primary-gradient">
+                                <i class="bi bi-grid-3x3-gap-fill"></i>
+                                <span>Explore Projects</span>
+                            </a>
+                            <a href="Ayoraf_Hossain_Internship_CV2.pdf" target="_blank" rel="noopener noreferrer" class="btn-ghost">
+                                <i class="bi bi-file-earmark-arrow-down"></i>
+                                <span>Resume (PDF)</span>
+                            </a>
+                            <a href="#contact" class="btn-ghost">
+                                <i class="bi bi-envelope"></i>
+                                <span>Contact Me</span>
+                            </a>
+                        </div>
 
-                            View Project
+                        <div class="social-icons flex-wrap">
+                            <a href="https://github.com/AyorafHossain" target="_blank" rel="noopener noreferrer" class="social-pill">
+                                <i class="bi bi-github"></i>
+                                <span>github.com/AyorafHossain</span>
+                            </a>
+                            <a href="https://www.linkedin.com/in/ayoraf/" target="_blank" rel="noopener noreferrer" class="social-pill">
+                                <i class="bi bi-linkedin"></i>
+                                <span>linkedin.com/in/ayoraf</span>
+                            </a>
+                        </div>
+                    </div>
 
-                        </a>
+                    <div class="col-lg-5">
+                        <div class="hero-visual">
+                            <div class="image-border">
+                                <img src="images/profile.jpg" alt="Ayoraf Hossain portrait" class="profile-image">
+                            </div>
 
+                            <div class="hero-float-badges">
+                                <span class="float-chip">
+                                    <i class="bi bi-mortarboard-fill text-info"></i>
+                                    CGPA <strong>3.84 / 4.00</strong>
+                                </span>
+                                <span class="float-chip">
+                                    <i class="bi bi-code-slash text-primary"></i>
+                                    <strong>400+</strong> CP Solved
+                                </span>
+                                <span class="float-chip">
+                                    <i class="bi bi-geo-alt-fill text-success"></i>
+                                    Noakhali, BD
+                                </span>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Key Snapshot Metrics -->
+        <section class="metrics-strip" aria-label="Portfolio highlights">
+            <div class="container">
+                <div class="metrics-grid">
+                    <div class="row g-3">
+                        <div class="col-6 col-md-3">
+                            <div class="metric-item">
+                                <div class="metric-value">3.84</div>
+                                <div class="metric-label">BSSE CGPA (out of 4.00)</div>
+                            </div>
+                        </div>
+                        <div class="col-6 col-md-3">
+                            <div class="metric-item">
+                                <div class="metric-value">8</div>
+                                <div class="metric-label">Featured Software &amp; ML Projects</div>
+                            </div>
+                        </div>
+                        <div class="col-6 col-md-3">
+                            <div class="metric-item">
+                                <div class="metric-value">400+</div>
+                                <div class="metric-label">Problems Solved (CF, LC, UVa)</div>
+                            </div>
+                        </div>
+                        <div class="col-6 col-md-3">
+                            <div class="metric-item">
+                                <div class="metric-value">5</div>
+                                <div class="metric-label">Contest &amp; Exhibition Honors</div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Technical Skills Section -->
+        <section id="skills" class="section-padding dark-section">
+            <div class="container">
+                <div class="section-header text-center reveal-up">
+                    <span class="section-eyebrow">Engineering Stack</span>
+                    <h2 class="section-title">Technical Skills</h2>
+                    <p class="section-subtitle">
+                        Languages, frameworks, databases, data science libraries, core CS foundations, and developer tooling.
+                    </p>
+                </div>
+
+                <div class="row g-4">
+                    <!-- 1. Programming Languages -->
+                    <div class="col-md-6 col-lg-4 reveal-up">
+                        <div class="surface-card">
+                            <div class="skill-category-head">
+                                <div class="skill-icon-box"><i class="bi bi-code-slash"></i></div>
+                                <h3 class="skill-category-title">Programming Languages</h3>
+                            </div>
+                            <div class="pill-group">
+                                <span class="tech-pill">C</span>
+                                <span class="tech-pill">C++</span>
+                                <span class="tech-pill">Java</span>
+                                <span class="tech-pill">Dart</span>
+                                <span class="tech-pill">Python</span>
+                                <span class="tech-pill">PHP</span>
+                                <span class="tech-pill">JavaScript</span>
+                                <span class="tech-pill">SQL</span>
+                                <span class="tech-pill">HTML5</span>
+                                <span class="tech-pill">CSS3</span>
+                            </div>
+                        </div>
+                    </div>
+
+                    <!-- 2. Frameworks & Mobile -->
+                    <div class="col-md-6 col-lg-4 reveal-up">
+                        <div class="surface-card">
+                            <div class="skill-category-head">
+                                <div class="skill-icon-box"><i class="bi bi-phone-fill"></i></div>
+                                <h3 class="skill-category-title">Frameworks &amp; Mobile</h3>
+                            </div>
+                            <div class="pill-group">
+                                <span class="tech-pill">Flutter (Provider)</span>
+                                <span class="tech-pill">Firebase Firestore</span>
+                                <span class="tech-pill">Firebase Auth</span>
+                                <span class="tech-pill">Firebase Storage</span>
+                                <span class="tech-pill">FCM Push</span>
+                                <span class="tech-pill">Bootstrap</span>
+                                <span class="tech-pill">Java Swing</span>
+                                <span class="tech-pill">AWT</span>
+                            </div>
+                        </div>
+                    </div>
+
+                    <!-- 3. Backend & Databases -->
+                    <div class="col-md-6 col-lg-4 reveal-up">
+                        <div class="surface-card">
+                            <div class="skill-category-head">
+                                <div class="skill-icon-box"><i class="bi bi-database-fill-gear"></i></div>
+                                <h3 class="skill-category-title">Backend &amp; Databases</h3>
+                            </div>
+                            <div class="pill-group">
+                                <span class="tech-pill">MySQL</span>
+                                <span class="tech-pill">Relational Database Design</span>
+                                <span class="tech-pill">CRUD Architecture</span>
+                                <span class="tech-pill">PHP</span>
+                                <span class="tech-pill">Apache</span>
+                                <span class="tech-pill">RESTful APIs</span>
+                                <span class="tech-pill">JSON</span>
+                            </div>
+                        </div>
+                    </div>
+
+                    <!-- 4. Data Science & ML -->
+                    <div class="col-md-6 col-lg-4 reveal-up">
+                        <div class="surface-card">
+                            <div class="skill-category-head">
+                                <div class="skill-icon-box"><i class="bi bi-graph-up-arrow"></i></div>
+                                <h3 class="skill-category-title">Data Science &amp; ML</h3>
+                            </div>
+                            <div class="pill-group">
+                                <span class="tech-pill">Python</span>
+                                <span class="tech-pill">Pandas</span>
+                                <span class="tech-pill">NumPy</span>
+                                <span class="tech-pill">Scikit-learn</span>
+                                <span class="tech-pill">Matplotlib</span>
+                                <span class="tech-pill">Seaborn</span>
+                                <span class="tech-pill">Joblib</span>
+                                <span class="tech-pill">Streamlit</span>
+                                <span class="tech-pill">Jupyter Notebook</span>
+                            </div>
+                        </div>
+                    </div>
+
+                    <!-- 5. Core CS & Systems -->
+                    <div class="col-md-6 col-lg-4 reveal-up">
+                        <div class="surface-card">
+                            <div class="skill-category-head">
+                                <div class="skill-icon-box"><i class="bi bi-cpu-fill"></i></div>
+                                <h3 class="skill-category-title">Core CS &amp; Systems</h3>
+                            </div>
+                            <div class="pill-group">
+                                <span class="tech-pill">OOP</span>
+                                <span class="tech-pill">Data Structures &amp; Algorithms</span>
+                                <span class="tech-pill">Distributed Systems</span>
+                                <span class="tech-pill">Socket Programming</span>
+                                <span class="tech-pill">Multi-Threading</span>
+                                <span class="tech-pill">Design Patterns</span>
+                                <span class="tech-pill">Software Testing &amp; QA</span>
+                            </div>
+                        </div>
+                    </div>
+
+                    <!-- 6. Developer Tools -->
+                    <div class="col-md-6 col-lg-4 reveal-up">
+                        <div class="surface-card">
+                            <div class="skill-category-head">
+                                <div class="skill-icon-box"><i class="bi bi-tools"></i></div>
+                                <h3 class="skill-category-title">Developer Tools</h3>
+                            </div>
+                            <div class="pill-group">
+                                <span class="tech-pill">Git</span>
+                                <span class="tech-pill">GitHub</span>
+                                <span class="tech-pill">VS Code</span>
+                                <span class="tech-pill">IntelliJ IDEA</span>
+                                <span class="tech-pill">NetBeans</span>
+                                <span class="tech-pill">Android Studio</span>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Education Section -->
+        <section id="education" class="section-padding">
+            <div class="container">
+                <div class="section-header text-center reveal-up">
+                    <span class="section-eyebrow">Academic Foundation</span>
+                    <h2 class="section-title">Education</h2>
+                    <p class="section-subtitle">
+                        Formal training in software engineering, core computer science systems, and algorithmic problem solving.
+                    </p>
+                </div>
+
+                <div class="row g-4 align-items-stretch">
+                    <div class="col-lg-8 reveal-up">
+                        <div class="surface-card edu-card">
+                            <div class="edu-header">
+                                <div>
+                                    <h3 class="edu-degree">Bachelor of Science (Honours) in Software Engineering (BSSE)</h3>
+                                    <div class="edu-institution">
+                                        Institute of Information Technology (IIT), Noakhali Science and Technology University (NSTU)
+                                    </div>
+                                </div>
+                                <span class="edu-period">2022 – Present</span>
+                            </div>
+
+                            <div class="edu-score">
+                                <i class="bi bi-award-fill"></i>
+                                <span>CGPA: 3.84 / 4.00 · Completed 6th Semester</span>
+                            </div>
+
+                            <div class="coursework-label">Relevant Coursework</div>
+                            <div class="pill-group">
+                                <span class="tech-pill">Data Structures</span>
+                                <span class="tech-pill">Algorithm Analysis</span>
+                                <span class="tech-pill">Object-Oriented Programming</span>
+                                <span class="tech-pill">Design Patterns</span>
+                                <span class="tech-pill">Operating Systems</span>
+                                <span class="tech-pill">Distributed Systems</span>
+                                <span class="tech-pill">Computer Networks</span>
+                                <span class="tech-pill">DBMS I &amp; II</span>
+                                <span class="tech-pill">Software Testing &amp; QA</span>
+                                <span class="tech-pill">Web Technology</span>
+                            </div>
+                        </div>
+                    </div>
+
+                    <div class="col-lg-4 reveal-up">
+                        <div class="surface-card edu-card d-flex flex-column justify-content-between">
+                            <div>
+                                <div class="edu-header">
+                                    <div>
+                                        <h3 class="edu-degree">Higher Secondary Certificate (HSC)</h3>
+                                        <div class="edu-institution">
+                                            Govt. Mohammadpur Model School and College
+                                        </div>
+                                    </div>
+                                    <span class="edu-period">2021</span>
+                                </div>
+
+                                <div class="edu-score">
+                                    <i class="bi bi-patch-check-fill"></i>
+                                    <span>GPA: 5.00 / 5.00</span>
+                                </div>
+
+                                <p class="text-secondary small mb-0">
+                                    Completed Higher Secondary Science curriculum with top academic distinction prior to pursuing
+                                    Software Engineering at IIT, NSTU.
+                                </p>
+                            </div>
+
+                            <div class="mt-4 pt-3 border-top border-secondary border-opacity-25">
+                                <div class="d-flex justify-content-between small">
+                                    <span class="text-muted">Completion Year</span>
+                                    <span class="text-white fw-medium font-mono">2021</span>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Projects Section -->
+        <section id="projects" class="section-padding dark-section">
+            <div class="container">
+                <div class="section-header text-center reveal-up">
+                    <span class="section-eyebrow">Selected Work</span>
+                    <h2 class="section-title">Projects</h2>
+                    <p class="section-subtitle">
+                        Eight academic and personal projects spanning Flutter/Firebase, Java Swing, PHP/MySQL,
+                        Python network sockets, and machine learning.
+                    </p>
+                </div>
+
+                <!-- Category Filters -->
+                <div class="project-filters" role="group" aria-label="Filter projects by category">
+                    <button type="button" class="filter-btn active" data-filter="all">All Projects (8)</button>
+                    <button type="button" class="filter-btn" data-filter="mobile-web">Mobile &amp; Web (2)</button>
+                    <button type="button" class="filter-btn" data-filter="systems">Systems &amp; Networking (4)</button>
+                    <button type="button" class="filter-btn" data-filter="desktop-ml">Desktop &amp; ML (2)</button>
+                </div>
+
+                <div class="row g-4 justify-content-center" id="projectsGrid">
+
+                    <!-- Project 1: UniMarket -->
+                    <div class="col-md-6 col-lg-4 project-item reveal-up" data-category="mobile-web">
+                        <article class="project-card">
+                            <div class="project-media">
+                                <img src="images/UniMarket.png" alt="UniMarket Campus Marketplace and Rental Platform">
+                                <span class="project-year-badge">2025</span>
+                            </div>
+                            <div class="project-body">
+                                <span class="project-category">Mobile &amp; Web · Flutter</span>
+                                <h3 class="project-title">UniMarket — Campus Marketplace &amp; Rental Platform</h3>
+                                <p class="project-desc">
+                                    Cross-platform campus marketplace for NSTU students to buy, sell, rent, and exchange items,
+                                    featuring real-time buyer-seller chat, FCM push notifications, and an admin moderation portal.
+                                </p>
+                                <div class="pill-group">
+                                    <span class="tech-pill">Flutter</span>
+                                    <span class="tech-pill">Dart</span>
+                                    <span class="tech-pill">Firebase</span>
+                                    <span class="tech-pill">Provider</span>
+                                </div>
+                                <div class="project-footer">
+                                    <a href="https://github.com/AyorafHossain/UniMarket_SPL2_Project" target="_blank" rel="noopener noreferrer" class="btn-repo">
+                                        <i class="bi bi-github"></i>
+                                        <span>GitHub Repo</span>
+                                    </a>
+                                </div>
+                            </div>
+                        </article>
+                    </div>
+
+                    <!-- Project 2: SmartCalc -->
+                    <div class="col-md-6 col-lg-4 project-item reveal-up" data-category="desktop-ml">
+                        <article class="project-card">
+                            <div class="project-media">
+                                <img src="images/cal.png" alt="SmartCalc Advanced Scientific Computing Suite">
+                                <span class="project-year-badge">2024</span>
+                            </div>
+                            <div class="project-body">
+                                <span class="project-category">Desktop App · Java</span>
+                                <h3 class="project-title">SmartCalc — Advanced Scientific Computing Suite</h3>
+                                <p class="project-desc">
+                                    Modular Java Swing desktop calculator engineered with OOP across eight operational modes:
+                                    scientific functions, matrix algebra, quadratic/cubic solvers, statistics, base conversion, and bitwise ops.
+                                </p>
+                                <div class="pill-group">
+                                    <span class="tech-pill">Java</span>
+                                    <span class="tech-pill">Java Swing</span>
+                                    <span class="tech-pill">AWT</span>
+                                    <span class="tech-pill">OOP</span>
+                                </div>
+                                <div class="project-footer">
+                                    <a href="https://github.com/AyorafHossain/Advance-Scientific-Calculator-SPL" target="_blank" rel="noopener noreferrer" class="btn-repo">
+                                        <i class="bi bi-github"></i>
+                                        <span>GitHub Repo</span>
+                                    </a>
+                                </div>
+                            </div>
+                        </article>
+                    </div>
+
+                    <!-- Project 3: Hospital Management -->
+                    <div class="col-md-6 col-lg-4 project-item reveal-up" data-category="mobile-web">
+                        <article class="project-card">
+                            <div class="project-media">
+                                <img src="images/hms.jpeg" alt="Hospital and Clinical Patient Management Platform">
+                                <span class="project-year-badge">2024</span>
+                            </div>
+                            <div class="project-body">
+                                <span class="project-category">Web Portal · PHP &amp; MySQL</span>
+                                <h3 class="project-title">Hospital &amp; Clinical Patient Management Platform</h3>
+                                <p class="project-desc">
+                                    PHP and MySQL clinical patient record portal supporting full CRUD operations, dynamic search
+                                    by patient ID, name, disease, or doctor, and selectable tabular column views.
+                                </p>
+                                <div class="pill-group">
+                                    <span class="tech-pill">PHP</span>
+                                    <span class="tech-pill">MySQL</span>
+                                    <span class="tech-pill">HTML5</span>
+                                    <span class="tech-pill">CSS3</span>
+                                    <span class="tech-pill">JavaScript</span>
+                                </div>
+                                <div class="project-footer">
+                                    <a href="https://github.com/AyorafHossain/Hospital_Management" target="_blank" rel="noopener noreferrer" class="btn-repo">
+                                        <i class="bi bi-github"></i>
+                                        <span>GitHub Repo</span>
+                                    </a>
+                                </div>
+                            </div>
+                        </article>
+                    </div>
+
+                    <!-- Project 4: Social Media Impact ML Pipeline -->
+                    <div class="col-md-6 col-lg-4 project-item reveal-up" data-category="desktop-ml">
+                        <article class="project-card">
+                            <div class="project-media">
+                                <img src="images/ml-social-media.jpg" alt="Impact of Social Media on Academic Performance Machine Learning Pipeline">
+                                <span class="project-year-badge">2025</span>
+                            </div>
+                            <div class="project-body">
+                                <span class="project-category">Data Science &amp; ML · Python</span>
+                                <h3 class="project-title">Social Media Impact on Academic Performance — ML Pipeline</h3>
+                                <p class="project-desc">
+                                    Python ML pipeline featuring label-encoded preprocessing, exploratory data analysis, and Decision Tree
+                                    &amp; Random Forest classifiers serialized via Joblib, paired with a Streamlit prediction app.
+                                </p>
+                                <div class="pill-group">
+                                    <span class="tech-pill">Python</span>
+                                    <span class="tech-pill">Scikit-learn</span>
+                                    <span class="tech-pill">Pandas</span>
+                                    <span class="tech-pill">Streamlit</span>
+                                    <span class="tech-pill">Joblib</span>
+                                </div>
+                                <div class="project-footer">
+                                    <a href="https://github.com/AyorafHossain/Data-Science-Project" target="_blank" rel="noopener noreferrer" class="btn-repo">
+                                        <i class="bi bi-github"></i>
+                                        <span>GitHub Repo</span>
+                                    </a>
+                                </div>
+                            </div>
+                        </article>
+                    </div>
+
+                    <!-- Project 5: Multiplayer Racing Game with Chat -->
+                    <div class="col-md-6 col-lg-4 project-item reveal-up" data-category="systems">
+                        <article class="project-card">
+                            <div class="project-media">
+                                <img src="images/racing-game.jpg" alt="Multiplayer Racing Game with Real-Time Chat">
+                                <span class="project-year-badge">2026</span>
+                            </div>
+                            <div class="project-body">
+                                <span class="project-category">Networking · Python Sockets</span>
+                                <h3 class="project-title">Multiplayer Racing Game with Chat</h3>
+                                <p class="project-desc">
+                                    Networked multiplayer racing game designed to let players host or join live races
+                                    and exchange real-time chat messages during gameplay using Python sockets and multi-threading.
+                                </p>
+                                <div class="pill-group">
+                                    <span class="tech-pill">Python</span>
+                                    <span class="tech-pill">Network Sockets</span>
+                                    <span class="tech-pill">Multi-Threading</span>
+                                </div>
+                                <div class="project-footer">
+                                    <a href="https://github.com/AyorafHossain/multiplayer-racing-game" target="_blank" rel="noopener noreferrer" class="btn-repo">
+                                        <i class="bi bi-github"></i>
+                                        <span>GitHub Repo</span>
+                                    </a>
+                                </div>
+                            </div>
+                        </article>
+                    </div>
+
+                    <!-- Project 6: Collaborative Whiteboard -->
+                    <div class="col-md-6 col-lg-4 project-item reveal-up" data-category="systems">
+                        <article class="project-card">
+                            <div class="project-media">
+                                <img src="images/whiteboard.jpg" alt="Collaborative Real-Time Whiteboard">
+                                <span class="project-year-badge">2026</span>
+                            </div>
+                            <div class="project-body">
+                                <span class="project-category">Networking · Python Sockets</span>
+                                <h3 class="project-title">Collaborative Whiteboard</h3>
+                                <p class="project-desc">
+                                    Shared real-time drawing canvas built with Python network sockets and multi-threading
+                                    so multiple connected users can sketch and collaborate simultaneously with live state updates.
+                                </p>
+                                <div class="pill-group">
+                                    <span class="tech-pill">Python</span>
+                                    <span class="tech-pill">Network Sockets</span>
+                                    <span class="tech-pill">Multi-Threading</span>
+                                </div>
+                                <div class="project-footer">
+                                    <a href="https://github.com/AyorafHossain/collaborative-whiteboard" target="_blank" rel="noopener noreferrer" class="btn-repo">
+                                        <i class="bi bi-github"></i>
+                                        <span>GitHub Repo</span>
+                                    </a>
+                                </div>
+                            </div>
+                        </article>
+                    </div>
+
+                    <!-- Project 7: Torrent-Inspired P2P File Sharing -->
+                    <div class="col-md-6 col-lg-4 project-item reveal-up" data-category="systems">
+                        <article class="project-card">
+                            <div class="project-media">
+                                <img src="images/p2p-sharing.jpg" alt="Torrent-Inspired Peer-to-Peer File Sharing System">
+                                <span class="project-status-badge">In Progress</span>
+                                <span class="project-year-badge">2026</span>
+                            </div>
+                            <div class="project-body">
+                                <span class="project-category">Distributed Systems · TCP/IP</span>
+                                <h3 class="project-title">Torrent-Inspired Peer-to-Peer File Sharing System</h3>
+                                <p class="project-desc">
+                                    Peer-to-peer file-sharing system under active development that downloads file pieces concurrently
+                                    from multiple peers over TCP/IP sockets and reassembles them into the original file.
+                                </p>
+                                <div class="pill-group">
+                                    <span class="tech-pill">Python</span>
+                                    <span class="tech-pill">TCP/IP Sockets</span>
+                                    <span class="tech-pill">Multi-Threading</span>
+                                </div>
+                                <div class="project-footer">
+                                    <a href="https://github.com/AyorafHossain/torrent-inspired-p2p-file-sharing" target="_blank" rel="noopener noreferrer" class="btn-repo">
+                                        <i class="bi bi-github"></i>
+                                        <span>GitHub Repo</span>
+                                    </a>
+                                </div>
+                            </div>
+                        </article>
+                    </div>
+
+                    <!-- Project 8: Multithreaded Dictionary Server -->
+                    <div class="col-md-6 col-lg-4 project-item reveal-up" data-category="systems">
+                        <article class="project-card">
+                            <div class="project-media">
+                                <img src="images/dictionary-server.jpg" alt="Multithreaded Dictionary Server Architecture">
+                                <span class="project-year-badge">2026</span>
+                            </div>
+                            <div class="project-body">
+                                <span class="project-category">Networking · Client-Server</span>
+                                <h3 class="project-title">Multithreaded Dictionary Server</h3>
+                                <p class="project-desc">
+                                    Client-server architecture engineered to handle simultaneous concurrent word lookup requests
+                                    efficiently using Python network sockets and multi-threaded request handling.
+                                </p>
+                                <div class="pill-group">
+                                    <span class="tech-pill">Python</span>
+                                    <span class="tech-pill">Socket Programming</span>
+                                    <span class="tech-pill">Multi-Threading</span>
+                                </div>
+                                <div class="project-footer">
+                                    <a href="https://github.com/AyorafHossain/multithreaded-dictionary-server" target="_blank" rel="noopener noreferrer" class="btn-repo">
+                                        <i class="bi bi-github"></i>
+                                        <span>GitHub Repo</span>
+                                    </a>
+                                </div>
+                            </div>
+                        </article>
                     </div>
 
                 </div>
-
             </div>
+        </section>
 
-            <!-- Project 2 -->
-
-            <div class="col-md-4">
-
-                <div class="card project-card h-100">
-
-                    <img src="/images/hms.jpeg"
-                    class="card-img-top">
-
-                    <div class="card-body">
-
-                        <h5 class="card-title">
-                            Hospital Management System
-                        </h5>
-
-                        <p class="card-text">
-
-                            Java Swing based hospital management system.
-
-                        </p>
-
-                        <a href="https://github.com/AyorafHossain/Database-Management-System-.git"
-                        target="_blank"
-                        class="btn btn-primary">
-
-                            View Project
-
-                        </a>
-
-                    </div>
-
+        <!-- Competitive Programming Section -->
+        <section id="competitive-programming" class="section-padding">
+            <div class="container">
+                <div class="section-header text-center reveal-up">
+                    <span class="section-eyebrow">Algorithms &amp; Problem Solving</span>
+                    <h2 class="section-title">Competitive Programming</h2>
+                    <p class="section-subtitle">
+                        Consistent algorithmic practice in C and C++ across Codeforces, LeetCode, and UVa Online Judge.
+                    </p>
                 </div>
 
-            </div>
-
-            <!-- Project 3 -->
-
-            <div class="col-md-4">
-
-                <div class="card project-card h-100">
-
-                    <img src="/images/UniMarket.png"
-                    class="card-img-top">
-
-                    <div class="card-body">
-
-                        <h5 class="card-title">
-                            UniMarket App
-                        </h5>
-
-                        <p class="card-text">
-
-                            Flutter based marketplace application.
-
-                        </p>
-
-                        <a href="#"
-                        class="btn btn-primary">
-
-                            View Project
-
-                        </a>
-
+                <div class="cp-summary-banner reveal-up">
+                    <div class="row align-items-center g-3">
+                        <div class="col-md-8">
+                            <h3 class="h5 fw-bold text-white mb-1">400+ Algorithmic &amp; Data Structure Problems Solved</h3>
+                            <p class="text-secondary mb-0 small">
+                                Practicing arrays, pointers, recursion, number theory, greedy strategies, binary search,
+                                and dynamic programming while archiving solutions openly on GitHub.
+                            </p>
+                        </div>
+                        <div class="col-md-4 text-md-end">
+                            <span class="float-chip">
+                                <i class="bi bi-braces-asterisk text-info"></i>
+                                Primary Languages: <strong>C / C++</strong>
+                            </span>
+                        </div>
                     </div>
-
                 </div>
 
+                <div class="row g-4">
+                    <!-- Codeforces -->
+                    <div class="col-md-4 reveal-up">
+                        <div class="surface-card cp-card">
+                            <div>
+                                <div class="cp-platform-head">
+                                    <h3 class="cp-platform-name mb-0">Codeforces</h3>
+                                    <i class="bi bi-bar-chart-fill text-primary fs-4"></i>
+                                </div>
+                                <span class="cp-handle">@ayoraf12</span>
+                                <div class="cp-solved">150+</div>
+                                <p class="text-muted small mb-0">Problems Solved</p>
+                            </div>
+                            <div class="cp-links">
+                                <a href="https://codeforces.com/profile/ayoraf12" target="_blank" rel="noopener noreferrer" class="btn-repo">
+                                    <i class="bi bi-box-arrow-up-right"></i>
+                                    <span>Profile</span>
+                                </a>
+                                <a href="https://github.com/AyorafHossain/Codeforces-problem" target="_blank" rel="noopener noreferrer" class="btn-repo">
+                                    <i class="bi bi-github"></i>
+                                    <span>Solutions</span>
+                                </a>
+                            </div>
+                        </div>
+                    </div>
+
+                    <!-- LeetCode -->
+                    <div class="col-md-4 reveal-up">
+                        <div class="surface-card cp-card">
+                            <div>
+                                <div class="cp-platform-head">
+                                    <h3 class="cp-platform-name mb-0">LeetCode</h3>
+                                    <i class="bi bi-terminal-fill text-warning fs-4"></i>
+                                </div>
+                                <span class="cp-handle">@ayorafhossain</span>
+                                <div class="cp-solved">150+</div>
+                                <p class="text-muted small mb-0">Problems Solved</p>
+                            </div>
+                            <div class="cp-links">
+                                <a href="https://leetcode.com/u/ayorafhossain/" target="_blank" rel="noopener noreferrer" class="btn-repo">
+                                    <i class="bi bi-box-arrow-up-right"></i>
+                                    <span>Profile</span>
+                                </a>
+                                <a href="https://github.com/AyorafHossain/LeetCode-Problem-Solving" target="_blank" rel="noopener noreferrer" class="btn-repo">
+                                    <i class="bi bi-github"></i>
+                                    <span>Solutions</span>
+                                </a>
+                            </div>
+                        </div>
+                    </div>
+
+                    <!-- UVa Online Judge -->
+                    <div class="col-md-4 reveal-up">
+                        <div class="surface-card cp-card">
+                            <div>
+                                <div class="cp-platform-head">
+                                    <h3 class="cp-platform-name mb-0">UVa Online Judge</h3>
+                                    <i class="bi bi-cpu-fill text-info fs-4"></i>
+                                </div>
+                                <span class="cp-handle">@ayorafhossain</span>
+                                <div class="cp-solved">100+</div>
+                                <p class="text-muted small mb-0">Problems Solved</p>
+                            </div>
+                            <div class="cp-links">
+                                <a href="https://github.com/AyorafHossain/UVA-25-Problem" target="_blank" rel="noopener noreferrer" class="btn-repo">
+                                    <i class="bi bi-github"></i>
+                                    <span>Solutions Repo</span>
+                                </a>
+                            </div>
+                        </div>
+                    </div>
+                </div>
             </div>
+        </section>
 
-        </div>
+        <!-- Achievements & Leadership Section -->
+        <section id="achievements" class="section-padding dark-section">
+            <div class="container">
+                <div class="section-header text-center reveal-up">
+                    <span class="section-eyebrow">Honors &amp; Involvement</span>
+                    <h2 class="section-title">Achievements</h2>
+                    <p class="section-subtitle">
+                        Recognitions across programming contests, science fests, project exhibitions, and technical club leadership.
+                    </p>
+                </div>
 
-    </div>
+                <div class="row g-4 align-items-stretch">
+                    <!-- Left: Chronological Honors List -->
+                    <div class="col-lg-8 reveal-up">
+                        <div class="achievement-row">
+                            <div class="rank-badge rank-silver">
+                                <span class="rank-num">2nd</span>
+                                <span class="rank-year">2025</span>
+                            </div>
+                            <div class="achievement-meta">
+                                <h3 class="achievement-title">Runner-Up (2nd Place)</h3>
+                                <p class="achievement-event">Project Exhibition, 6th ECE Day</p>
+                                <div class="achievement-org">
+                                    <i class="bi bi-building me-1"></i>Institute of Science and Technology (IST)
+                                </div>
+                            </div>
+                        </div>
 
-</section>
+                        <div class="achievement-row">
+                            <div class="rank-badge rank-silver">
+                                <span class="rank-num">2nd</span>
+                                <span class="rank-year">2024</span>
+                            </div>
+                            <div class="achievement-meta">
+                                <h3 class="achievement-title">2nd Place</h3>
+                                <p class="achievement-event">3rd NSTU National Science Fest</p>
+                                <div class="achievement-org">
+                                    <i class="bi bi-award me-1"></i>NSTU Science Club
+                                </div>
+                            </div>
+                        </div>
 
-<!-- Contact -->
+                        <div class="achievement-row">
+                            <div class="rank-badge rank-cobalt">
+                                <span class="rank-num">6th</span>
+                                <span class="rank-year">2024</span>
+                            </div>
+                            <div class="achievement-meta">
+                                <h3 class="achievement-title">6th Place</h3>
+                                <p class="achievement-event">Inter-University Programming Contest</p>
+                                <div class="achievement-org">
+                                    <i class="bi bi-code-square me-1"></i>NSTU EEE Day
+                                </div>
+                            </div>
+                        </div>
 
-<section id="contact" class="section-padding dark-section">
+                        <div class="achievement-row">
+                            <div class="rank-badge rank-cobalt">
+                                <span class="rank-num">4th</span>
+                                <span class="rank-year">2024</span>
+                            </div>
+                            <div class="achievement-meta">
+                                <h3 class="achievement-title">4th Place</h3>
+                                <p class="achievement-event">SRS Poster Presentation</p>
+                                <div class="achievement-org">
+                                    <i class="bi bi-easel me-1"></i>IT Club, NSTU
+                                </div>
+                            </div>
+                        </div>
 
-    <div class="container text-center">
+                        <div class="achievement-row">
+                            <div class="rank-badge rank-gold">
+                                <span class="rank-num">1st</span>
+                                <span class="rank-year">2023</span>
+                            </div>
+                            <div class="achievement-meta">
+                                <h3 class="achievement-title">1st Place — Champion</h3>
+                                <p class="achievement-event">Programming Contest</p>
+                                <div class="achievement-org">
+                                    <i class="bi bi-trophy-fill me-1"></i>IT Club, NSTU
+                                </div>
+                            </div>
+                        </div>
+                    </div>
 
-        <h2 class="section-title">
-            Contact Me
-        </h2>
+                    <!-- Right: Co-Curricular Leadership & Languages -->
+                    <div class="col-lg-4 reveal-up">
+                        <div class="surface-card d-flex flex-column justify-content-between">
+                            <div>
+                                <h3 class="h5 fw-bold text-white mb-3">
+                                    <i class="bi bi-people-fill text-info me-2"></i>Leadership &amp; Co-Curricular
+                                </h3>
 
-        <p class="mt-4">
+                                <div class="club-item">
+                                    <div class="club-title">
+                                        <i class="bi bi-terminal me-1"></i> IT Club (IIT, NSTU)
+                                    </div>
+                                    <p class="club-desc">
+                                        Active member in peer programming, workshops, coding bootcamps, and project collaboration.
+                                    </p>
+                                </div>
 
-            <i class="bi bi-envelope-fill"></i>
-            ayorafhossain@gmail.com
+                                <div class="club-item">
+                                    <div class="club-title">
+                                        <i class="bi bi-rocket-takeoff me-1"></i> NSTU Science Club
+                                    </div>
+                                    <p class="club-desc">
+                                        Active member participating and volunteering in science fests, tech exhibitions, and contests.
+                                    </p>
+                                </div>
+                            </div>
 
-        </p>
+                            <div class="mt-4 pt-3 border-top border-secondary border-opacity-25">
+                                <div class="coursework-label">Languages</div>
+                                <div class="lang-row">
+                                    <span class="text-white fw-medium">Bengali</span>
+                                    <span class="text-muted small">Native Language</span>
+                                </div>
+                                <div class="lang-row">
+                                    <span class="text-white fw-medium">English</span>
+                                    <span class="text-muted small">Professional Working</span>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
 
-        <div class="mt-4">
+        <!-- Contact Section -->
+        <section id="contact" class="section-padding">
+            <div class="container">
+                <div class="section-header text-center reveal-up">
+                    <span class="section-eyebrow">Get In Touch</span>
+                    <h2 class="section-title">Contact</h2>
+                    <p class="section-subtitle">
+                        Open to Software Engineering Internship opportunities (SE 4100), collaborative software projects, and research.
+                    </p>
+                </div>
 
-            <a href="https://linkedin.com"
-            target="_blank"
-            class="btn btn-primary m-2">
+                <div class="row g-3 reveal-up">
+                    <div class="col-md-6 col-lg-4">
+                        <div class="contact-item-card">
+                            <div class="contact-icon"><i class="bi bi-envelope-fill"></i></div>
+                            <div>
+                                <div class="contact-label">Academic Email</div>
+                                <a href="mailto:ayoraf2518@student.nstu.edu.bd" class="contact-value">ayoraf2518@student.nstu.edu.bd</a>
+                            </div>
+                            <button type="button" class="copy-btn" data-copy="ayoraf2518@student.nstu.edu.bd" aria-label="Copy academic email">Copy</button>
+                        </div>
+                    </div>
 
-                <i class="bi bi-linkedin"></i>
-                LinkedIn
+                    <div class="col-md-6 col-lg-4">
+                        <div class="contact-item-card">
+                            <div class="contact-icon"><i class="bi bi-envelope-at-fill"></i></div>
+                            <div>
+                                <div class="contact-label">Personal Email</div>
+                                <a href="mailto:ayorafhossain@gmail.com" class="contact-value">ayorafhossain@gmail.com</a>
+                            </div>
+                            <button type="button" class="copy-btn" data-copy="ayorafhossain@gmail.com" aria-label="Copy personal email">Copy</button>
+                        </div>
+                    </div>
 
+                    <div class="col-md-6 col-lg-4">
+                        <div class="contact-item-card">
+                            <div class="contact-icon"><i class="bi bi-telephone-fill"></i></div>
+                            <div>
+                                <div class="contact-label">Phone</div>
+                                <a href="tel:+8801601930722" class="contact-value">+880 1601-930722</a>
+                            </div>
+                        </div>
+                    </div>
+
+                    <div class="col-md-6 col-lg-4">
+                        <div class="contact-item-card">
+                            <div class="contact-icon"><i class="bi bi-github"></i></div>
+                            <div>
+                                <div class="contact-label">GitHub</div>
+                                <a href="https://github.com/AyorafHossain" target="_blank" rel="noopener noreferrer" class="contact-value">github.com/AyorafHossain</a>
+                            </div>
+                        </div>
+                    </div>
+
+                    <div class="col-md-6 col-lg-4">
+                        <div class="contact-item-card">
+                            <div class="contact-icon"><i class="bi bi-linkedin"></i></div>
+                            <div>
+                                <div class="contact-label">LinkedIn</div>
+                                <a href="https://www.linkedin.com/in/ayoraf/" target="_blank" rel="noopener noreferrer" class="contact-value">linkedin.com/in/ayoraf</a>
+                            </div>
+                        </div>
+                    </div>
+
+                    <div class="col-md-6 col-lg-4">
+                        <div class="contact-item-card">
+                            <div class="contact-icon"><i class="bi bi-file-earmark-pdf-fill"></i></div>
+                            <div>
+                                <div class="contact-label">Curriculum Vitae</div>
+                                <a href="Ayoraf_Hossain_Internship_CV2.pdf" target="_blank" rel="noopener noreferrer" class="contact-value">Open Internship CV (PDF)</a>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+    </main>
+
+    <!-- Footer -->
+    <footer>
+        <div class="container d-flex flex-column flex-sm-row justify-content-between align-items-center gap-2">
+            <span>&copy; 2026 Ayoraf Hossain · Software Engineering Portfolio</span>
+            <a href="#home" class="text-secondary text-decoration-none small">
+                Back to top <i class="bi bi-arrow-up-short"></i>
             </a>
-
-            <a href="https://github.com/AyorafHossain"
-            target="_blank"
-            class="btn btn-light m-2">
-
-                <i class="bi bi-github"></i>
-                GitHub
-
-            </a>
-
         </div>
+    </footer>
 
-    </div>
-
-</section>
-
-<!-- Footer -->
-
-<footer>
-
-    © 2026 Ayoraf Hossain | All Rights Reserved
-
-</footer>
-
-<!-- Bootstrap JS -->
-
-<script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/js/bootstrap.bundle.min.js"></script>
-
+    <!-- Bootstrap JS -->
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/js/bootstrap.bundle.min.js"></script>
+    <script src="js/main.js"></script>
 </body>
+
 </html>
