@@ -689,21 +689,6 @@ h1, h2, h3, h4, h5, .navbar-brand {
     color: #e2e8f0;
 }
 
-.project-status-badge {
-    position: absolute;
-    top: 12px;
-    left: 12px;
-    font-family: var(--font-mono);
-    font-size: 0.72rem;
-    font-weight: 600;
-    padding: 4px 10px;
-    border-radius: 999px;
-    background: rgba(245, 158, 11, 0.18);
-    backdrop-filter: blur(8px);
-    border: 1px solid rgba(245, 158, 11, 0.45);
-    color: #fcd34d;
-}
-
 .project-body {
     padding: 22px;
     display: flex;
