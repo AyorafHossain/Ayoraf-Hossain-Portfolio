@@ -814,15 +814,6 @@ h1, h2, h3, h4, h5, .navbar-brand {
     margin-bottom: 4px;
 }
 
-.cp-links {
-    display: flex;
-    flex-wrap: wrap;
-    gap: 10px;
-    margin-top: 18px;
-    padding-top: 14px;
-    border-top: 1px solid var(--border-subtle);
-}
-
 /* Achievements List & Leadership */
 .achievement-row {
     display: flex;
